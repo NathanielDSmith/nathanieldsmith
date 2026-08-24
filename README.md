@@ -1,24 +1,16 @@
-<h1 align="center">Hi, I'm Nathaniel Smith</h1>
-<h3 align="center">Software Engineer based in Japan</h3>
+Software engineer building fintech, mobile, and full-stack systems. I work across the entire stack: backend services and APIs, data pipelines, automation tools, and user interfaces.
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=NathanielDSmith&label=Profile%20views&color=0e75b6&style=flat" />
-</p>
+Recent work:
 
-I'm a software engineer working across fintech and mobile applications. Most of my work happens in private repositories, where I build full-stack systems ranging from backend services and APIs to mobile apps, automation tools, and data pipelines.
+Yucha is a personal finance web app built with React, TypeScript, Vite, and IndexedDB. It's an opportunity cost calculator that shows what your spending could become by retirement. Dashboard-first design with real-time budget tracking, goal planning, and financial snapshots. Portfolio-ready for LinkedIn launch.
 
-Recently I shipped a cross-platform social app to the App Store, built with Flutter and Supabase. The project covered a lot of ground: real-time messaging, push notifications via Firebase and TypeScript edge functions, voice calling with Agora RTC, OAuth authentication, location-based features, and state management with Riverpod. The app is in Japanese and built for a Japanese audience.
+I shipped a cross-platform social app to the App Store built with Flutter and Supabase. It handles real-time messaging, voice calling via Agora RTC, push notifications with Firebase, OAuth authentication, location features, and state management with Riverpod. Built for a Japanese audience.
 
 I also work on trading analytics tools, charting systems, financial scanners, and Discord integrations.
 
-In startup environments I tend to work across the whole stack, from database design and backend architecture to UI and data visualisation.
+In startup environments I design and build end-to-end systems from database architecture and APIs through to UI and data visualization.
 
-Current focus areas include mobile development, full-stack systems, API integrations, and automation.
-
-**Portfolio:** https://nathanielsmith.tech
-**GitHub:** https://github.com/NathanielDSmith
-**LinkedIn:** https://linkedin.com/in/nathaniel-damien-smith
-**Email:** nathanieldamiensmith@gmail.com
+Focus areas: mobile development, full-stack systems, fintech, API integrations, data visualization, automation.
 
 <h3 align="left">Languages</h3>
 <p>
