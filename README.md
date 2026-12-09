@@ -5,7 +5,7 @@ Software engineer building fintech, mobile, and full-stack systems, from databas
 ### Recent work
 
 - **[Yucha]([link])**: a personal finance app that shows what today's spending could become by retirement. Dashboard-first, with real-time budget tracking, goal planning and financial snapshots. React, TypeScript, Vite, IndexedDB.
-- **[Social app]([App Store link])**: a cross-platform app on the App Store for a Japanese audience. Real-time messaging, voice calls (Agora RTC), push notifications (Firebase), OAuth and location features. Flutter, Supabase, Riverpod.
+- **[Ibasho]**: a cross-platform app on the App Store for a Japanese audience. Real-time messaging, voice calls (Agora RTC), push notifications (Firebase), OAuth and location features. Flutter, Supabase, Riverpod.
 - **Trading tools**: analytics, charting, financial scanners and Discord integrations.
 
 **Focus:** mobile, full-stack systems, fintech, API integrations, data visualization, automation.
